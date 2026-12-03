@@ -1,16 +1,22 @@
-# Finn — Atualizações públicas Beta
+# Finn — Atualizações para Android
 
-Este repositório público é o canal de distribuição de APKs **de homologação** do Finn Financeiro, desenvolvidos no repositório privado de código da F. Labs.
+Repositório oficial de distribuição de versões do **Finn Financeiro**, desenvolvido pela F. Labs.
 
-O aplicativo consulta [o manifesto Beta](updates/beta.json) por HTTPS e só apresenta atualizações quando a versão publicada é superior à instalada.
+Os APKs são publicados após validação técnica e disponibilizados ao próprio aplicativo por meio de um manifesto HTTPS com versão, URL, tamanho e SHA-256. O Finn verifica o arquivo antes de abrir o instalador do Android, que solicita a confirmação do usuário.
 
-Para cada release, o manifesto fornece versão, URL oficial e SHA-256. O Finn baixa o APK, verifica o arquivo e pede ao **instalador do Android** autorização para atualizar. Não existe instalação silenciosa.
+O código-fonte e os dados financeiros pessoais não são publicados neste repositório.
 
-- Identificador Beta: `com.flabs.finn.homolog`
-- Certificado Beta: assinatura fixa exclusiva para testes e preservada entre as versões 0.4, 0.5 e 0.6
-- Conteúdo deste repositório: APKs de distribuição e manifesto, sem dados financeiros
-- O canal de produção utilizará assinatura própria e testes adicionais de segurança
+## Compatibilidade e segurança
 
-**Situação do canal:** a consulta de versões foi implementada no Finn 0.6.0; a primeira publicação pública do APK depende da configuração da credencial `FINN_RELEASES_TOKEN` e da homologação do build Android. Enquanto não houver release, o manifesto indica `status: unpublished` e o aplicativo não anuncia atualizações inexistentes.
+- **Nome apresentado ao usuário:** Finn
+- **Identificador técnico atual:** `com.flabs.finn.homolog` — permanece fixo para preservar atualizações da instalação existente
+- **Canal técnico:** `updates/beta.json` — endereço mantido por compatibilidade, sem uso da palavra no nome público
+- **Assinatura:** certificado de homologação fixo para as versões já instaladas; não deve ser utilizado para distribuição comercial
+- **Instalação:** somente com consentimento pelo instalador Android; não há atualização silenciosa
+- **Integridade:** verificação SHA-256, versão, identificador e certificado antes do instalador
 
-A instalação no Android preserva dados e aplicativos apenas quando o mesmo identificador de pacote e a mesma assinatura são mantidos. Faça backup antes de atualizar.
+## Estado de distribuição
+
+Ainda não há release pública no canal. O aplicativo informa essa situação corretamente e permanece utilizável offline. A publicação depende de credencial de escrita restrita ao repositório de releases e aprovação dos testes, seguida de homologação física do upgrade e do backup/restauração.
+
+Não desinstale a versão existente para atualizar. Exporte um backup previamente e confira saldos e assinaturas após a instalação.
