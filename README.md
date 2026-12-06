@@ -20,3 +20,11 @@ O código-fonte e os dados financeiros pessoais não são publicados neste repos
 Ainda não há release pública no canal. O aplicativo informa essa situação corretamente e permanece utilizável offline. A publicação depende de credencial de escrita restrita ao repositório de releases e aprovação dos testes, seguida de homologação física do upgrade e do backup/restauração.
 
 Não desinstale a versão existente para atualizar. Exporte um backup previamente e confira saldos e assinaturas após a instalação.
+
+## Publicação OTA — fluxo manual aprovado
+
+Workflow: `.github/workflows/publish-beta.yml` (Actions → Publish verified Finn OTA beta).
+
+Configuração única: criar um fine-grained personal access token do proprietário com acesso somente ao repositório privado `fsfalch/Finn`, permissão **Actions: Read-only** (Metadata: Read-only padrão). Salvar como secret de Actions `FINN_SOURCE_READ_TOKEN` no repositório de distribuição. Não compartilhar o token em mensagens, commits ou logs.
+
+O workflow usa o token apenas para recuperar o artefato privado; o GITHUB_TOKEN do repositório de distribuição publica o asset e o manifesto. Exige aprovação explícita, execução Android bem-sucedida, SHA do commit, versão e versionCode exatos. Valida novamente certificado, packageId, versão, tamanho, SHA-256 e disponibilidade pública do mesmo APK antes de modificar o manifesto. A versão 0.13.2 foi rejeitada visualmente e não deve ser publicada; a próxima candidata será 0.13.3 (Cobalt), com versionCode >= 16. Nenhuma alteração automática é feita no dispositivo sem confirmação do usuário. O pipeline ainda precisa ser executado e homologado.
