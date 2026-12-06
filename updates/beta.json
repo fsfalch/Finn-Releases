@@ -2,6 +2,17 @@
   "schema": 1,
   "channel": "beta",
   "packageId": "com.flabs.finn.homolog",
-  "status": "unpublished",
-  "message": "Nenhuma versão pública foi disponibilizada neste canal. O app instalado permanece funcional."
+  "status": "published",
+  "version": "0.13.3",
+  "versionCode": 16,
+  "title": "Finn 0.13.3 — Cobalt Edition",
+  "notes": [
+    "Identidade Cobalt e restauração do logotipo institucional",
+    "Melhorias de legibilidade e apresentação financeira",
+    "Candidata para homologação da distribuição OTA"
+  ],
+  "apkUrl": "https://github.com/fsfalch/Finn-Releases/releases/download/v0.13.3-beta/Finn_0.13.3.apk",
+  "sha256": "65bd9c4a56a13fb0a8a87f51069c0e7a3849c7f6b3072e0beea0aa2fcfad8f81",
+  "sizeBytes": 5478926,
+  "publishedAt": "2026-12-06T14:26:46Z"
 }
