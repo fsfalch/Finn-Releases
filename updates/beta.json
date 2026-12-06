@@ -3,16 +3,16 @@
   "channel": "beta",
   "packageId": "com.flabs.finn.homolog",
   "status": "published",
-  "version": "0.13.5",
-  "versionCode": 18,
-  "title": "Finn 0.13.5 — Cobalt · OTA & Stability",
+  "version": "0.14.0",
+  "versionCode": 19,
+  "title": "Finn 0.14.0 — Everyday Finance",
   "notes": [
-    "Marca Finn adaptativa aos temas claro, escuro e automático",
-    "Histórico local de versões, progresso e mensagens de atualização",
-    "Refinamentos de legibilidade e transições; dados financeiros preservados"
+    "42 instituições pré-cadastradas e tipos de conta",
+    "Categorias, assinaturas e pagamentos com sugestões editáveis; cadastro de cartões",
+    "Interface Cobalt mais sóbria, contas na tela inicial e listas simplificadas"
   ],
-  "apkUrl": "https://github.com/fsfalch/Finn-Releases/releases/download/v0.13.5-beta/Finn_0.13.5.apk",
-  "sha256": "b48170a9f1744afed32b4913d6495a3cdf1eb726a4d06b41b21ac0ecf921e8b5",
-  "sizeBytes": 5479291,
-  "publishedAt": "2026-12-06T16:19:46Z"
+  "apkUrl": "https://github.com/fsfalch/Finn-Releases/releases/download/v0.14.0-beta/Finn_0.14.0.apk",
+  "sha256": "7db983344157782fc89e49f6d996c358bb7fdf408ae0318979370ccc1851f06f",
+  "sizeBytes": 5485061,
+  "publishedAt": "2026-12-06T19:30:30Z"
 }
