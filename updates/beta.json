@@ -3,16 +3,16 @@
   "channel": "beta",
   "packageId": "com.flabs.finn.homolog",
   "status": "published",
-  "version": "0.13.3",
-  "versionCode": 16,
-  "title": "Finn 0.13.3 — Cobalt Edition",
+  "version": "0.13.5",
+  "versionCode": 18,
+  "title": "Finn 0.13.5 — Cobalt · OTA & Stability",
   "notes": [
-    "Identidade Cobalt e restauração do logotipo institucional",
-    "Melhorias de legibilidade e apresentação financeira",
-    "Candidata para homologação da distribuição OTA"
+    "Marca Finn adaptativa aos temas claro, escuro e automático",
+    "Histórico local de versões, progresso e mensagens de atualização",
+    "Refinamentos de legibilidade e transições; dados financeiros preservados"
   ],
-  "apkUrl": "https://github.com/fsfalch/Finn-Releases/releases/download/v0.13.3-beta/Finn_0.13.3.apk",
-  "sha256": "65bd9c4a56a13fb0a8a87f51069c0e7a3849c7f6b3072e0beea0aa2fcfad8f81",
-  "sizeBytes": 5478926,
-  "publishedAt": "2026-12-06T14:26:46Z"
+  "apkUrl": "https://github.com/fsfalch/Finn-Releases/releases/download/v0.13.5-beta/Finn_0.13.5.apk",
+  "sha256": "b48170a9f1744afed32b4913d6495a3cdf1eb726a4d06b41b21ac0ecf921e8b5",
+  "sizeBytes": 5479291,
+  "publishedAt": "2026-12-06T16:19:46Z"
 }
